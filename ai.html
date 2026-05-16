@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Assistant - ITI MASTER HUB</title>
+
+<link rel="stylesheet" href="assets/css/style.css.css">
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+<div class="logo">⚡ ITI MASTER HUB</div>
+
+<div>
+<a href="index.html">Home</a>
+<a href="trades.html">Trades</a>
+<a href="mcq.html">MCQ</a>
+<a href="notes.html">Notes</a>
+<a href="ai.html" class="active">AI</a>
+<a href="jobs.html">Jobs</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+
+<div class="hero-box">
+
+<h1>🤖 AI Study Assistant</h1>
+
+<p>
+Ask any ITI COPA, Electrician, Fitter or Welder doubt and get instant answers
+</p>
+
+</div>
+
+</section>
+
+<!-- ===== AI CHAT BOX ===== -->
+<div class="container">
+
+<div class="card" style="grid-column:1/-1; text-align:center;">
+
+<h2 style="color:#00f2ff; margin-bottom:15px;">
+💬 Ask Your ITI Doubt
+</h2>
+
+<!-- INPUT -->
+<input 
+type="text" 
+placeholder="Type your question here..."
+style="
+width:80%;
+padding:12px;
+border-radius:10px;
+border:1px solid #00f2ff55;
+background:rgba(0,0,0,0.4);
+color:white;
+outline:none;
+margin-bottom:15px;
+box-shadow:0 0 10px #00f2ff22;
+"
+/>
+
+<br>
+
+<!-- BUTTON -->
+<button class="btn" onclick="generateAnswer()">
+🚀 Generate Answer
+</button>
+
+</div>
+
+<!-- ANSWER BOX -->
+<div class="card" id="aiBox" style="grid-column:1/-1;">
+<h3>🤖 AI Response</h3>
+<p id="aiResponse">
+AI answer will appear here after you ask a question...
+</p>
+</div>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+© ITI MASTER HUB • AI Learning Assistant
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+/* ===================================================
+   ITI MASTER HUB - FINAL UNIFIED CYBERPUNK CSS
+=================================================== */
+
+/* ===== RESET ===== */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:radial-gradient(circle at top,#0a0f1f,#05070d);
+color:white;
+overflow-x:hidden;
+min-height:100vh;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 28px;
+background:rgba(10,15,30,0.75);
+backdrop-filter:blur(12px);
+border-bottom:1px solid #00f2ff33;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
+color:#00f2ff;
+text-shadow:0 0 10px #00f2ff;
+letter-spacing:1px;
+}
+
+nav div{
+display:flex;
+align-items:center;
+gap:10px;
+flex-wrap:wrap;
+}
+
+nav div a{
+color:#ccc;
+text-decoration:none;
+font-size:14px;
+padding:6px 10px;
+position:relative;
+transition:0.3s;
+}
+
+nav div a:hover{
+color:#00f2ff;
+}
+
+nav div a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-4px;
+width:0%;
+height:2px;
+background:linear-gradient(90deg,#00f2ff,#0066ff);
+transition:0.3s;
+}
+
+nav div a:hover::after{
+width:100%;
+}
+
+nav div a.active{
+color:#00f2ff;
+}
+
+nav div a.active::after{
+width:100%;
+box-shadow:0 0 10px #00f2ff;
+}
+
+/* ===== HERO ===== */
+.hero{
+padding:90px 20px 60px;
+text-align:center;
+}
+
+.hero-box{
+max-width:850px;
+margin:auto;
+}
+
+.hero h1{
+font-size:48px;
+color:#00f2ff;
+text-shadow:0 0 20px #00f2ff;
+}
+
+.hero p{
+font-size:17px;
+color:#aaa;
+margin-top:10px;
+}
+
+/* ===== BUTTON ===== */
+.btn{
+padding:12px 22px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:linear-gradient(45deg,#00f2ff,#0066ff);
+color:white;
+font-size:14px;
+font-weight:600;
+transition:0.3s;
+box-shadow:0 0 15px #00f2ff33;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 25px #00f2ff;
+}
+
+/* ===== GRID ===== */
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:22px;
+padding:40px;
+}
+
+/* ===== CARD ===== */
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid #00f2ff22;
+border-radius:16px;
+padding:22px;
+backdrop-filter:blur(10px);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-7px);
+box-shadow:0 0 22px #00f2ff33;
+border:1px solid #00f2ff55;
+}
+
+.icon{
+font-size:30px;
+color:#00f2ff;
+margin-bottom:10px;
+text-shadow:0 0 10px #00f2ff;
+}
+
+.card h2,
+.card h3{
+color:#00f2ff;
+margin-bottom:10px;
+}
+
+.card p{
+color:#b8b8b8;
+font-size:14px;
+line-height:1.6;
+}
+
+/* ===== INPUT ===== */
+input,textarea{
+width:100%;
+padding:12px;
+margin-top:10px;
+border-radius:10px;
+border:1px solid #00f2ff33;
+background:rgba(0,0,0,0.4);
+color:white;
+}
+
+input:focus,textarea:focus{
+border-color:#00f2ff;
+box-shadow:0 0 10px #00f2ff44;
+}
+
+/* ===== TRADE BUTTONS ===== */
+.trade-buttons{
+display:flex;
+flex-direction:column;
+gap:10px;
+margin-top:10px;
+}
+
+.trade-buttons a{
+text-decoration:none;
+}
+
+/* ===== FOOTER ===== */
+footer{
+text-align:center;
+padding:25px;
+margin-top:40px;
+color:#777;
+border-top:1px solid #00f2ff22;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:12px;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+.container{
+padding:20px;
+}
+}
